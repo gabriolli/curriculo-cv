@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Gabriel Marques Piza - Currículo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+  :root{
+    --text: #000000;
+    --muted: #999999;
+    --rule: #000000;
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #e9e9e9;
+  }
+
+  body {
+    font-family: 'Lato', Arial, sans-serif;
+    color: var(--text);
+    display: flex;
+    justify-content: center;
+    padding: 24px 12px;
+  }
+
+  .page {
+    width: 210mm;
+    min-height: 297mm;
+    background: #ffffff;
+    padding: 18mm;
+    box-shadow: 0 0 12px rgba(0,0,0,0.15);
+  }
+
+  /* ---------- Header ---------- */
+  .name {
+    text-align: center;
+    font-size: 26pt;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    margin: 0;
+  }
+
+  .location {
+    text-align: center;
+    color: var(--muted);
+    font-size: 11.5pt;
+    margin: 4px 0 10px 0;
+  }
+
+  .contact-row {
+    text-align: center;
+    font-size: 11pt;
+    margin-bottom: 22px;
+    line-height: 1.5;
+  }
+
+  .contact-row .sep {
+    margin: 0 10px;
+    color: var(--text);
+  }
+
+  .contact-row i {
+    margin-right: 5px;
+  }
+
+  .contact-row a {
+    color: var(--text);
+    text-decoration: none;
+  }
+
+  /* ---------- Section headings ---------- */
+  h2 {
+    font-size: 13.5pt;
+    font-weight: 700;
+    margin: 18px 0 4px 0;
+    padding-bottom: 5px;
+    border-bottom: 1.2px solid var(--rule);
+  }
+
+  section:first-of-type h2 {
+    margin-top: 0;
+  }
+
+  /* ---------- Generic entry row (title/location, subtitle/dates) ---------- */
+  .row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    font-size: 11pt;
+  }
+
+  .row .left { text-align: left; }
+  .row .right { text-align: right; white-space: nowrap; }
+
+  .entry { margin-top: 10px; }
+  .entry .title { font-weight: 700; }
+  .entry .subtitle { font-style: italic; }
+  .entry .dates { font-style: italic; }
+
+  .tech-stack {
+    font-style: italic;
+    font-size: 11pt;
+    margin-top: 1px;
+  }
+
+  ul.bullets {
+    margin: 6px 0 0 0;
+    padding-left: 18px;
+  }
+
+  ul.bullets li {
+    font-size: 11pt;
+    line-height: 1.45;
+    padding-left: 2px;
+    margin-bottom: 2px;
+  }
+
+  p.summary {
+    font-size: 11pt;
+    line-height: 1.55;
+    text-align: justify;
+    margin: 6px 0 0 0;
+  }
+
+  /* ---------- Habilidades / Idiomas ---------- */
+  .skills-table {
+    margin-top: 8px;
+    font-size: 11pt;
+  }
+
+  .skills-table .skills-row {
+    display: flex;
+    margin-bottom: 6px;
+  }
+
+  .skills-table .skills-label {
+    font-weight: 700;
+    width: 110px;
+    flex-shrink: 0;
+  }
+
+  .skills-table .skills-value {
+    line-height: 1.5;
+  }
+
+  .lang-row {
+    display: flex;
+    font-size: 11pt;
+    margin-bottom: 2px;
+  }
+
+  .lang-row .lang-label {
+    font-weight: 700;
+    width: 110px;
+    flex-shrink: 0;
+  }
+
+  @media print {
+    body { background: #fff; padding: 0; }
+    .page { box-shadow: none; width: auto; min-height: auto; padding: 18mm; }
+    @page { size: A4; margin: 0; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <h1 class="name">Gabriel Marques Piza</h1>
+  <div class="location">Franca-SP</div>
+  <div class="contact-row">
+    <span><i class="fa-solid fa-phone"></i>(35) 99107-3227</span>
+    <span class="sep">|</span>
+    <span><i class="fa-solid fa-envelope"></i><a href="mailto:gmpiza777@gmail.com">gmpiza777@gmail.com</a></span>
+    <span class="sep">|</span>
+    <span><i class="fa-solid fa-calendar-days"></i>04/05/2004</span>
+    <span class="sep">|</span>
+    <span><i class="fa-brands fa-github"></i><a href="https://github.com/gabriolli" target="_blank" rel="noopener">Gabriel Marques</a></span>
+    <span class="sep">|</span>
+    <span><i class="fa-brands fa-linkedin"></i><a href="https://linkedin.com/in/gabriolli" target="_blank" rel="noopener">Gabriel Marques</a></span>
+  </div>
+
+  <section>
+    <h2>Resumo Profissional</h2>
+    <p class="summary">
+      Profissional de tecnologia com base sólida em programação e 2 anos de experiência no setor técnico
+      de drones. Alio o conhecimento acadêmico à prática de mercado, com histórico de desenvolvimento
+      de projetos universitários e criação de automações reais que otimizam processos rotineiros no trabalho
+      atual. Busco novas oportunidades como Desenvolvedor de Software, pronto para aplicar minha
+      capacidade analítica, facilidade de aprendizado e paixão por tecnologia em desafios complexos de
+      desenvolvimento.
+    </p>
+  </section>
+
+  <section>
+    <h2>Formação Acadêmica</h2>
+    <div class="entry">
+      <div class="row">
+        <span class="left title">Universidade de Franca (UNIFRAN)</span>
+        <span class="right">Franca, SP</span>
+      </div>
+      <div class="row">
+        <span class="left subtitle">Bacharelado em Ciência da Computação</span>
+        <span class="right dates">Jan 2023 – Dez 2026</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Histórico Profissional</h2>
+    <div class="entry">
+      <div class="row">
+        <span class="left title">Drone West</span>
+        <span class="right">Franca, SP</span>
+      </div>
+      <div class="row">
+        <span class="left subtitle">Técnico em Manutenção de Drones Senior</span>
+        <span class="right dates">Mai 2025 – Atual</span>
+      </div>
+      <ul class="bullets">
+        <li>Realizo manutenção em todas as linhas de drones.</li>
+        <li>Atuo como parte do time de desenvolvimento de projetos de engenharia.</li>
+        <li>Realizei treinamentos de alunos em cursos de manutenções e eletrônica.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Projetos</h2>
+    <div class="entry">
+      <div class="row">
+        <span class="left title">App de Anotações Dinâmicas</span>
+        <span class="right">Projeto Individual (1 semana)</span>
+      </div>
+      <div class="tech-stack">React Native | TypeScript | SQLite | Cursor IDE (IA)</div>
+      <ul class="bullets">
+        <li>Desenvolvimento de um aplicativo mobile focado em praticidade e agilidade para anotação de tarefas do dia a dia, surgido de uma necessidade real do ambiente de trabalho.</li>
+        <li>Implementação de funcionalidades de usabilidade com alta agilidade, destacando-se o anexo de fotos utilizando bibliotecas nativas e o agendamento de notificações programadas.</li>
+        <li>Arquitetura estruturada em backend com TypeScript e banco de dados local SQLite, utilizando agentes de IA (Cursor IDE) para acelerar e otimizar todo o ciclo de desenvolvimento.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="row">
+        <span class="left title">Sistema de Gestão de Cobranças (Anti-Calote)</span>
+        <span class="right">Projeto Full-Stack (Em Equipe)</span>
+      </div>
+      <div class="tech-stack">Node.js | TypeScript | Next.js | PostgreSQL | Clean Architecture</div>
+      <ul class="bullets">
+        <li>Desenvolvimento de um sistema de ponta a ponta focado em reduzir a inadimplência de academias, automatizando o ciclo de assinaturas e cobranças avulsas via PIX e Cartão de Crédito.</li>
+        <li>Implementação de uma “régua de cobrança” assíncrona (cron jobs) integrada à Evolution API para envio automático de mensagens no WhatsApp e à API do Asaas para processamento de webhooks.</li>
+        <li>Backend robusto estruturado sob princípios de Clean Architecture (Express, Knex), aliado a um painel administrativo e de captação de leads desenvolvido com Next.js, Tailwind CSS e Docker.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Habilidades</h2>
+    <div class="skills-table">
+      <div class="skills-row">
+        <div class="skills-label">Competências:</div>
+        <div class="skills-value">Desenvolvimento de APIs - Clean Architecture - Desenvolvimento Mobile - Estrutura de Dados - Integração de Sistemas - Infraestrutura de Rede.</div>
+      </div>
+      <div class="skills-row">
+        <div class="skills-label">Ferramentas:</div>
+        <div class="skills-value">Node.js - TypeScript - Next.js - React Native - PostgreSQL - SQLite - Python - FastAPI - Docker.</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Idiomas</h2>
+    <div class="lang-row">
+      <div class="lang-label">Português</div>
+      <div>– Nativo</div>
+    </div>
+    <div class="lang-row">
+      <div class="lang-label">Inglês</div>
+      <div>– Intermediário (B1)</div>
+    </div>
+  </section>
+
+</div>
+</body>
+</html>
