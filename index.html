@@ -50,14 +50,14 @@
     text-align: center;
     color: var(--muted);
     font-size: 11.5pt;
-    margin: 4px 0 10px 0;
+    margin: 6px 0 14px 0;
   }
 
   .contact-row {
     text-align: center;
     font-size: 11pt;
-    margin-bottom: 22px;
-    line-height: 1.5;
+    margin-bottom: 30px;
+    line-height: 1.6;
   }
 
   .contact-row .sep {
@@ -78,8 +78,8 @@
   h2 {
     font-size: 13.5pt;
     font-weight: 700;
-    margin: 18px 0 4px 0;
-    padding-bottom: 5px;
+    margin: 28px 0 10px 0;
+    padding-bottom: 6px;
     border-bottom: 1.2px solid var(--rule);
   }
 
@@ -99,7 +99,7 @@
   .row .left { text-align: left; }
   .row .right { text-align: right; white-space: nowrap; }
 
-  .entry { margin-top: 10px; }
+  .entry { margin-top: 18px; }
   .entry .title { font-weight: 700; }
   .entry .subtitle { font-style: italic; }
   .entry .dates { font-style: italic; }
@@ -107,37 +107,37 @@
   .tech-stack {
     font-style: italic;
     font-size: 11pt;
-    margin-top: 1px;
+    margin-top: 4px;
   }
 
   ul.bullets {
-    margin: 6px 0 0 0;
+    margin: 9px 0 0 0;
     padding-left: 18px;
   }
 
   ul.bullets li {
     font-size: 11pt;
-    line-height: 1.45;
+    line-height: 1.55;
     padding-left: 2px;
-    margin-bottom: 2px;
+    margin-bottom: 6px;
   }
 
   p.summary {
     font-size: 11pt;
-    line-height: 1.55;
+    line-height: 1.7;
     text-align: justify;
-    margin: 6px 0 0 0;
+    margin: 10px 0 0 0;
   }
 
   /* ---------- Habilidades / Idiomas ---------- */
   .skills-table {
-    margin-top: 8px;
+    margin-top: 12px;
     font-size: 11pt;
   }
 
   .skills-table .skills-row {
     display: flex;
-    margin-bottom: 6px;
+    margin-bottom: 12px;
   }
 
   .skills-table .skills-label {
@@ -147,13 +147,13 @@
   }
 
   .skills-table .skills-value {
-    line-height: 1.5;
+    line-height: 1.6;
   }
 
   .lang-row {
     display: flex;
     font-size: 11pt;
-    margin-bottom: 2px;
+    margin-bottom: 8px;
   }
 
   .lang-row .lang-label {
@@ -163,8 +163,16 @@
   }
 
   @media print {
-    body { background: #fff; padding: 0; }
-    .page { box-shadow: none; width: auto; min-height: auto; padding: 18mm; }
+    html, body { background: #fff; padding: 0; }
+    .page {
+      box-shadow: none;
+      width: auto;
+      min-height: auto;
+      padding: 18mm;
+      box-decoration-break: clone;
+      -webkit-box-decoration-break: clone;
+    }
+    .entry { break-inside: avoid; page-break-inside: avoid; }
     @page { size: A4; margin: 0; }
   }
 </style>
@@ -258,6 +266,19 @@
         <li>Backend robusto estruturado sob princípios de Clean Architecture (Express, Knex), aliado a um painel administrativo e de captação de leads desenvolvido com Next.js, Tailwind CSS e Docker.</li>
       </ul>
     </div>
+
+    <div class="entry">
+      <div class="row">
+        <span class="left title">TraceGuard (Plataforma de Observabilidade Self-Hosted)</span>
+        <span class="right">TCC em Equipe (Em Andamento)</span>
+      </div>
+      <div class="tech-stack">Node.js | TypeScript | Fastify | Next.js | PostgreSQL | RabbitMQ | Redis</div>
+      <ul class="bullets">
+        <li>Desenvolvimento de uma plataforma self-hosted de observabilidade unificada, reunindo telemetria APM com contexto de trace, dashboard em tempo real, motor de alertas e proteção RASP contra bots e scraping.</li>
+        <li>Implementação de pipeline de ingestão assíncrona com RabbitMQ e PostgreSQL, propagando contexto de trace via SDK próprio (AsyncLocalStorage) e transmitindo eventos em tempo real por WebSocket.</li>
+        <li>Arquitetura em monorepo pnpm (Fastify, Next.js, Redis), com motor de alertas configurável e mitigação de fadiga de notificações via cooldown/supressão.</li>
+      </ul>
+    </div>
   </section>
 
   <section>
@@ -265,11 +286,11 @@
     <div class="skills-table">
       <div class="skills-row">
         <div class="skills-label">Competências:</div>
-        <div class="skills-value">Desenvolvimento de APIs - Clean Architecture - Desenvolvimento Mobile - Estrutura de Dados - Integração de Sistemas - Infraestrutura de Rede.</div>
+        <div class="skills-value">Desenvolvimento de APIs - Clean Architecture - Desenvolvimento Mobile - Observabilidade e Monitoramento - Mensageria Assíncrona - Estrutura de Dados - Integração de Sistemas - Infraestrutura de Rede.</div>
       </div>
       <div class="skills-row">
         <div class="skills-label">Ferramentas:</div>
-        <div class="skills-value">Node.js - TypeScript - Next.js - React Native - PostgreSQL - SQLite - Python - FastAPI - Docker.</div>
+        <div class="skills-value">Node.js - TypeScript - Fastify - Next.js - React Native - PostgreSQL - SQLite - RabbitMQ - Redis - Python - FastAPI - Docker.</div>
       </div>
     </div>
   </section>
