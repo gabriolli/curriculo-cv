@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gabriel Marques Piza - Resume</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+  :root{
+    --text: #000000;
+    --muted: #999999;
+    --rule: #000000;
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #e9e9e9;
+  }
+
+  body {
+    font-family: 'Lato', Arial, sans-serif;
+    color: var(--text);
+    display: flex;
+    justify-content: center;
+    padding: 24px 12px;
+  }
+
+  .page {
+    width: 210mm;
+    min-height: 297mm;
+    background: #ffffff;
+    padding: 18mm;
+    box-shadow: 0 0 12px rgba(0,0,0,0.15);
+  }
+
+  /* ---------- Header ---------- */
+  .name {
+    text-align: center;
+    font-size: 26pt;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    margin: 0;
+  }
+
+  .location {
+    text-align: center;
+    color: var(--muted);
+    font-size: 11.5pt;
+    margin: 6px 0 14px 0;
+  }
+
+  .contact-row {
+    text-align: center;
+    font-size: 11pt;
+    margin-bottom: 30px;
+    line-height: 1.6;
+  }
+
+  .contact-row .sep {
+    margin: 0 10px;
+    color: var(--text);
+  }
+
+  .contact-row i {
+    margin-right: 5px;
+  }
+
+  .contact-row a {
+    color: var(--text);
+    text-decoration: none;
+  }
+
+  /* ---------- Section headings ---------- */
+  h2 {
+    font-size: 13.5pt;
+    font-weight: 700;
+    margin: 28px 0 10px 0;
+    padding-bottom: 6px;
+    border-bottom: 1.2px solid var(--rule);
+  }
+
+  section:first-of-type h2 {
+    margin-top: 0;
+  }
+
+  /* ---------- Generic entry row (title/location, subtitle/dates) ---------- */
+  .row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    font-size: 11pt;
+  }
+
+  .row .left { text-align: left; }
+  .row .right { text-align: right; white-space: nowrap; }
+
+  .entry { margin-top: 18px; }
+  .entry .title { font-weight: 700; }
+  .entry .subtitle { font-style: italic; }
+  .entry .dates { font-style: italic; }
+
+  .tech-stack {
+    font-style: italic;
+    font-size: 11pt;
+    margin-top: 4px;
+  }
+
+  ul.bullets {
+    margin: 9px 0 0 0;
+    padding-left: 18px;
+  }
+
+  ul.bullets li {
+    font-size: 11pt;
+    line-height: 1.55;
+    padding-left: 2px;
+    margin-bottom: 6px;
+  }
+
+  p.summary {
+    font-size: 11pt;
+    line-height: 1.7;
+    text-align: justify;
+    margin: 10px 0 0 0;
+  }
+
+  /* ---------- Skills / Languages ---------- */
+  .skills-table {
+    margin-top: 12px;
+    font-size: 11pt;
+  }
+
+  .skills-table .skills-row {
+    display: flex;
+    margin-bottom: 12px;
+  }
+
+  .skills-table .skills-label {
+    font-weight: 700;
+    width: 110px;
+    flex-shrink: 0;
+  }
+
+  .skills-table .skills-value {
+    line-height: 1.6;
+  }
+
+  .lang-row {
+    display: flex;
+    font-size: 11pt;
+    margin-bottom: 8px;
+  }
+
+  .lang-row .lang-label {
+    font-weight: 700;
+    width: 110px;
+    flex-shrink: 0;
+  }
+
+  .entry a { color: inherit; }
+  .entry sub { font-size: 0.7em; line-height: 0; }
+
+  /* ---------- Mobile ---------- */
+  @media screen and (max-width: 700px) {
+    body { padding: 0; }
+    .page { width: 100%; padding: 24px 18px; box-shadow: none; }
+    .contact-row .sep { display: none; }
+    .contact-row span { display: block; }
+    .skills-table .skills-row { display: block; }
+    p.summary { text-align: left; }
+  }
+
+  @media print {
+    html, body { background: #fff; padding: 0; }
+    .page {
+      box-shadow: none;
+      width: auto;
+      min-height: auto;
+      padding: 18mm;
+      box-decoration-break: clone;
+      -webkit-box-decoration-break: clone;
+    }
+    .entry { break-inside: avoid; page-break-inside: avoid; }
+    @page { size: A4; margin: 0; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <h1 class="name">Gabriel Marques Piza</h1>
+  <div class="location">Junior Full Stack Developer | Franca, SP, Brazil</div>
+  <div class="contact-row">
+    <span><i class="fa-solid fa-phone"></i>+55 (35) 99107-3227</span>
+    <span class="sep">|</span>
+    <span><i class="fa-solid fa-envelope"></i><a href="mailto:gmpiza777@gmail.com">gmpiza777@gmail.com</a></span>
+    <span class="sep">|</span>
+    <span><i class="fa-brands fa-github"></i><a href="https://github.com/gabriolli" target="_blank" rel="noopener">gabriolli</a></span>
+    <span class="sep">|</span>
+    <span><i class="fa-brands fa-linkedin"></i><a href="https://linkedin.com/in/gabriolli" target="_blank" rel="noopener">gabriolli</a></span>
+  </div>
+
+  <section>
+    <h2>Professional Summary</h2>
+    <p class="summary">
+      Full stack developer with experience in TypeScript, Node.js, React, Next.js, Python, and PostgreSQL.
+      I built and deployed a booking system for a real client, with Docker and CI, and co-developed an open
+      source observability platform. At Drone West, I combine programming with hands-on knowledge of the
+      operation to automate processes. Seeking junior full stack or back-end roles.
+    </p>
+  </section>
+
+  <section>
+    <h2>Academic Background</h2>
+    <div class="entry">
+      <div class="row">
+        <span class="left title">Universidade de Franca (UNIFRAN)</span>
+        <span class="right">Franca, SP</span>
+      </div>
+      <div class="row">
+        <span class="left subtitle">Bachelor’s Degree in Computer Science</span>
+        <span class="right dates">Apr 2023 – Dec 2026</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Professional Experience</h2>
+    <div class="entry">
+      <div class="row">
+        <span class="left title">Drone West</span>
+        <span class="right">Franca, SP</span>
+      </div>
+      <div class="row">
+        <span class="left subtitle">Drone Technician</span>
+        <span class="right dates">Jul 2025 – Present</span>
+      </div>
+      <ul class="bullets">
+        <li>Develop internal solutions in Python, JavaScript, and C for web and microcontrollers.</li>
+        <li>Automated drone maintenance and calibration processes, reducing execution time.</li>
+        <li>Trained students in maintenance and electronics courses.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="row">
+        <span class="left title">Drone West</span>
+        <span class="right">Franca, SP</span>
+      </div>
+      <div class="row">
+        <span class="left subtitle">Customer Service Representative and Programming Trainee</span>
+        <span class="right dates">Sep 2024 – Jun 2025</span>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="row">
+        <span class="left title">Rural Drones</span>
+        <span class="right">Franca, SP</span>
+      </div>
+      <div class="row">
+        <span class="left subtitle">Customer Service and Sales</span>
+        <span class="right dates">May 2024 – Sep 2024</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+    <div class="entry">
+      <div class="row">
+        <span class="left title">Barbershop Booking System</span>
+        <span class="right">Individual Client Project</span>
+      </div>
+      <div class="tech-stack">Next.js | React | TypeScript | PostgreSQL | Tailwind CSS | Docker | GitHub Actions | Vitest</div>
+      <ul class="bullets">
+        <li>Built the online booking flow and an admin panel for scheduling, clients, and payments.</li>
+        <li>Prevented double bookings with a PostgreSQL constraint, even for simultaneous requests.</li>
+        <li>Deployed to a VPS with Docker and Coolify, with CI, tests, and data privacy features (LGPD).</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="row">
+        <span class="left title">TraceGuard (Self-Hosted Observability Platform)</span>
+        <span class="right">Two-Person Capstone Project | <a href="https://github.com/ThiagoBelagamba/Trace-Guard" target="_blank" rel="noopener">Code</a></span>
+      </div>
+      <div class="tech-stack">Node.js | TypeScript | Fastify | Express | Next.js | PostgreSQL | RabbitMQ | Redis | Docker</div>
+      <ul class="bullets">
+        <li>Redesigned the real-time dashboard and implemented the link between alerts and traces.</li>
+        <li>Built the LLM validation and the incident diagnosis evaluation, covering 112 traces.</li>
+        <li>The platform cut 150 potential notifications to 3 alerts in a lab test.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="row">
+        <span class="left title">Chrono GEE (N<sub>2</sub>O Emissions Forecasting)</span>
+        <span class="right">Team Academic Research</span>
+      </div>
+      <div class="tech-stack">NestJS | TypeScript | Prisma | PostgreSQL | JWT | Swagger | Docker | Python</div>
+      <ul class="bullets">
+        <li>Built the REST endpoints for the historical chart and state map, with data from 1970 to 2024.</li>
+        <li>Used a materialized view to avoid querying tables of about 18 million rows directly.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="row">
+        <span class="left title">Billing Management System (Anti-Calote)</span>
+        <span class="right">Team Full-Stack Project | <a href="https://github.com/gabriolli/projeto-anti-calote" target="_blank" rel="noopener">Code</a></span>
+      </div>
+      <div class="tech-stack">Node.js | Express | TypeScript | Next.js | PostgreSQL | Docker | Clean Architecture</div>
+      <ul class="bullets">
+        <li>PIX and credit card billing, with Asaas webhooks and automatic WhatsApp reminders.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="row">
+        <span class="left title">AnotaAí! (Notes App)</span>
+        <span class="right">Individual Project | <a href="https://github.com/gabriolli/anota-ai" target="_blank" rel="noopener">Code</a></span>
+      </div>
+      <div class="tech-stack">React Native | Expo | TypeScript | SQLite</div>
+      <ul class="bullets">
+        <li>Mobile app with photos, search, filters, and reminders, built in about a week.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="row">
+        <span class="left title">Study APIs</span>
+        <span class="right">Academic and Personal Projects</span>
+      </div>
+      <div class="tech-stack">Python | Flask | Rust | Clojure | TypeScript</div>
+      <ul class="bullets">
+        <li>E-commerce API in Flask and a team-built to-do API in three programming paradigms.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <div class="skills-table">
+      <div class="skills-row">
+        <div class="skills-label">Languages:</div>
+        <div class="skills-value">TypeScript - JavaScript - Python - SQL - C - HTML5 - CSS3.</div>
+      </div>
+      <div class="skills-row">
+        <div class="skills-label">Back-end:</div>
+        <div class="skills-value">Node.js - NestJS - Express - Fastify - Flask - REST APIs - WebSocket - JWT - Prisma - Zod - Swagger.</div>
+      </div>
+      <div class="skills-row">
+        <div class="skills-label">Front-end:</div>
+        <div class="skills-value">React - Next.js - Tailwind CSS - React Native - Expo.</div>
+      </div>
+      <div class="skills-row">
+        <div class="skills-label">Data:</div>
+        <div class="skills-value">PostgreSQL - SQLite - Redis - RabbitMQ.</div>
+      </div>
+      <div class="skills-row">
+        <div class="skills-label">DevOps:</div>
+        <div class="skills-value">Docker - GitHub Actions (CI/CD) - Git - Coolify - Vitest - k6 - Observability (APM).</div>
+      </div>
+      <div class="skills-row">
+        <div class="skills-label">Practices:</div>
+        <div class="skills-value">Clean Architecture - Automated Testing - Code Review - Documentation - LLMs and MCP.</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Languages</h2>
+    <div class="lang-row">
+      <div class="lang-label">Portuguese</div>
+      <div>– Native</div>
+    </div>
+    <div class="lang-row">
+      <div class="lang-label">English</div>
+      <div>– Intermediate (B1)</div>
+    </div>
+  </section>
+
+</div>
+</body>
+</html>
