@@ -2,14 +2,16 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<title>Gabriel Marques Piza - Currículo</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gabriel Marques Piza - Desenvolvedor Full Stack Júnior</title>
+<meta name="description" content="Currículo de Gabriel Marques Piza, desenvolvedor full stack júnior: TypeScript, Node.js, React, Next.js, Python e PostgreSQL.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 <style>
   :root{
     --text: #000000;
-    --muted: #999999;
+    --muted: #595959;
     --rule: #000000;
   }
 
@@ -142,7 +144,7 @@
 
   .skills-table .skills-label {
     font-weight: 700;
-    width: 110px;
+    width: 165px;
     flex-shrink: 0;
   }
 
@@ -160,6 +162,20 @@
     font-weight: 700;
     width: 110px;
     flex-shrink: 0;
+  }
+
+  .headline { text-align: center; font-size: 13pt; font-weight: 700; margin-top: 4px; }
+  .entry .note { font-weight: 400; }
+  .entry a { color: inherit; }
+
+  @media (max-width: 700px) {
+    body { padding: 0; }
+    .page { width: 100%; padding: 24px 18px; box-shadow: none; }
+    .contact-row .sep { display: none; }
+    .contact-row span { display: block; }
+    .skills-table .skills-row { display: block; }
+    .skills-table .skills-label { width: auto; }
+    p.summary { text-align: left; }
   }
 
   @media print {
@@ -181,61 +197,82 @@
 <div class="page">
 
   <h1 class="name">Gabriel Marques Piza</h1>
-  <div class="location">Franca-SP</div>
+  <div class="headline">Desenvolvedor Full Stack Júnior</div>
+  <div class="location">Franca, SP (presencial, híbrido ou remoto)</div>
   <div class="contact-row">
     <span><i class="fa-solid fa-phone"></i>(35) 99107-3227</span>
     <span class="sep">|</span>
     <span><i class="fa-solid fa-envelope"></i><a href="mailto:gmpiza777@gmail.com">gmpiza777@gmail.com</a></span>
     <span class="sep">|</span>
-    <span><i class="fa-solid fa-calendar-days"></i>04/05/2004</span>
+    <span><i class="fa-brands fa-github"></i><a href="https://github.com/gabriolli" target="_blank" rel="noopener">github.com/gabriolli</a></span>
     <span class="sep">|</span>
-    <span><i class="fa-brands fa-github"></i><a href="https://github.com/gabriolli" target="_blank" rel="noopener">Gabriel Marques</a></span>
-    <span class="sep">|</span>
-    <span><i class="fa-brands fa-linkedin"></i><a href="https://linkedin.com/in/gabriolli" target="_blank" rel="noopener">Gabriel Marques</a></span>
+    <span><i class="fa-brands fa-linkedin"></i><a href="https://linkedin.com/in/gabriolli" target="_blank" rel="noopener">linkedin.com/in/gabriolli</a></span>
   </div>
 
   <section>
-    <h2>Resumo Profissional</h2>
+    <h2>Resumo</h2>
     <p class="summary">
-      Profissional de tecnologia com base sólida em programação e 2 anos de experiência no setor técnico
-      de drones. Alio o conhecimento acadêmico à prática de mercado, com histórico de desenvolvimento
-      de projetos universitários e criação de automações reais que otimizam processos rotineiros no trabalho
-      atual. Busco novas oportunidades como Desenvolvedor de Software, pronto para aplicar minha
-      capacidade analítica, facilidade de aprendizado e paixão por tecnologia em desafios complexos de
-      desenvolvimento.
+      Desenvolvedor full stack com experiência em TypeScript, Node.js, React, Next.js, Python e PostgreSQL.
+      Criei e publiquei um sistema de agendamento para um cliente real, com Docker e CI, e desenvolvi em equipe
+      uma plataforma de observabilidade open source. Na Drone West, uno programação e contato com a operação
+      para automatizar processos.
     </p>
   </section>
 
   <section>
-    <h2>Formação Acadêmica</h2>
-    <div class="entry">
-      <div class="row">
-        <span class="left title">Universidade de Franca (UNIFRAN)</span>
-        <span class="right">Franca, SP</span>
+    <h2>Competências técnicas</h2>
+    <div class="skills-table">
+      <div class="skills-row">
+        <div class="skills-label">Linguagens:</div>
+        <div class="skills-value">TypeScript, JavaScript, Python, SQL, C, HTML5, CSS3</div>
       </div>
-      <div class="row">
-        <span class="left subtitle">Bacharelado em Ciência da Computação</span>
-        <span class="right dates">Jan 2023 – Dez 2026</span>
+      <div class="skills-row">
+        <div class="skills-label">Back-end:</div>
+        <div class="skills-value">Node.js, NestJS, Express, Fastify, Flask, APIs REST, WebSocket, JWT, Prisma, Zod, Swagger</div>
+      </div>
+      <div class="skills-row">
+        <div class="skills-label">Front-end e mobile:</div>
+        <div class="skills-value">React, Next.js, Tailwind CSS, React Native, Expo</div>
+      </div>
+      <div class="skills-row">
+        <div class="skills-label">Dados e mensageria:</div>
+        <div class="skills-value">PostgreSQL, SQLite, Redis, RabbitMQ</div>
+      </div>
+      <div class="skills-row">
+        <div class="skills-label">DevOps e qualidade:</div>
+        <div class="skills-value">Docker, GitHub Actions (CI/CD), Git, Coolify, Vitest, k6, observabilidade (APM)</div>
+      </div>
+      <div class="skills-row">
+        <div class="skills-label">Práticas:</div>
+        <div class="skills-value">Clean Architecture, testes automatizados, revisão de código, documentação técnica, LLMs e MCP</div>
       </div>
     </div>
   </section>
 
   <section>
-    <h2>Histórico Profissional</h2>
+    <h2>Experiência profissional</h2>
     <div class="entry">
       <div class="row">
-        <span class="left title">Drone West</span>
-        <span class="right">Franca, SP</span>
-      </div>
-      <div class="row">
-        <span class="left subtitle">Técnico em Manutenção de Drones Senior</span>
-        <span class="right dates">Mai 2025 – Atual</span>
+        <span class="left"><span class="title">Técnico de Drones</span>, Drone West</span>
+        <span class="right dates">Jul 2025 – Atual</span>
       </div>
       <ul class="bullets">
-        <li>Realizo manutenção em todas as linhas de drones.</li>
-        <li>Atuo como parte do time de desenvolvimento de projetos de engenharia.</li>
-        <li>Realizei treinamentos de alunos em cursos de manutenções e eletrônica.</li>
+        <li>Desenvolvo soluções internas em Python, JavaScript e C, para web e microcontroladores.</li>
+        <li>Automatizei processos de manutenção e calibração de drones, reduzindo o tempo de execução.</li>
+        <li>Treinei alunos em cursos de manutenção e eletrônica.</li>
       </ul>
+    </div>
+    <div class="entry">
+      <div class="row">
+        <span class="left"><span class="title">Atendente e Aprendiz em Programação</span>, Drone West</span>
+        <span class="right dates">Set 2024 – Jun 2025</span>
+      </div>
+    </div>
+    <div class="entry">
+      <div class="row">
+        <span class="left"><span class="title">Atendimento ao Cliente e Vendas</span>, Rural Drones</span>
+        <span class="right dates">Mai 2024 – Set 2024</span>
+      </div>
     </div>
   </section>
 
@@ -243,54 +280,70 @@
     <h2>Projetos</h2>
     <div class="entry">
       <div class="row">
-        <span class="left title">App de Anotações Dinâmicas</span>
-        <span class="right">Projeto Individual (1 semana)</span>
+        <span class="left"><span class="title">Sistema de Agendamento para Barbearia</span>, projeto individual para cliente</span>
+        <span class="right dates">2026</span>
       </div>
-      <div class="tech-stack">React Native | TypeScript | SQLite | Cursor IDE (IA)</div>
+      <div class="tech-stack">Next.js, React, TypeScript, PostgreSQL, Tailwind CSS, Docker, GitHub Actions, Vitest</div>
       <ul class="bullets">
-        <li>Desenvolvimento de um aplicativo mobile focado em praticidade e agilidade para anotação de tarefas do dia a dia, surgido de uma necessidade real do ambiente de trabalho.</li>
-        <li>Implementação de funcionalidades de usabilidade com alta agilidade, destacando-se o anexo de fotos utilizando bibliotecas nativas e o agendamento de notificações programadas.</li>
-        <li>Arquitetura estruturada em backend com TypeScript e banco de dados local SQLite, utilizando agentes de IA (Cursor IDE) para acelerar e otimizar todo o ciclo de desenvolvimento.</li>
+        <li>Desenvolvi o agendamento on-line e o painel administrativo, com agenda, clientes, pagamentos e exportação em CSV.</li>
+        <li>Impedi reservas duplicadas com uma restrição no PostgreSQL, que resolve pedidos simultâneos no próprio banco.</li>
+        <li>Publiquei em VPS com Docker e Coolify, com CI, testes automatizados e recursos de privacidade para a LGPD.</li>
       </ul>
     </div>
-
     <div class="entry">
       <div class="row">
-        <span class="left title">Sistema de Gestão de Cobranças (Anti-Calote)</span>
-        <span class="right">Projeto Full-Stack (Em Equipe)</span>
+        <span class="left"><span class="title">TraceGuard: observabilidade e APM</span>, TCC em dupla, <a href="https://github.com/ThiagoBelagamba/Trace-Guard" target="_blank" rel="noopener">código no GitHub</a></span>
+        <span class="right dates">2026</span>
       </div>
-      <div class="tech-stack">Node.js | TypeScript | Next.js | PostgreSQL | Clean Architecture</div>
+      <div class="tech-stack">TypeScript, Node.js, Fastify, Express, Next.js, PostgreSQL, RabbitMQ, Redis, WebSocket, MCP, Docker</div>
       <ul class="bullets">
-        <li>Desenvolvimento de um sistema de ponta a ponta focado em reduzir a inadimplência de academias, automatizando o ciclo de assinaturas e cobranças avulsas via PIX e Cartão de Crédito.</li>
-        <li>Implementação de uma “régua de cobrança” assíncrona (cron jobs) integrada à Evolution API para envio automático de mensagens no WhatsApp e à API do Asaas para processamento de webhooks.</li>
-        <li>Backend robusto estruturado sob princípios de Clean Architecture (Express, Knex), aliado a um painel administrativo e de captação de leads desenvolvido com Next.js, Tailwind CSS e Docker.</li>
+        <li>Redesenhei o painel em tempo real e implementei o vínculo entre cada alerta e os traces que o causaram.</li>
+        <li>Criei a validação de entrada e saída do LLM e a avaliação do diagnóstico de incidentes, com 112 traces de teste.</li>
+        <li>A plataforma reduziu 150 notificações potenciais a 3 alertas em teste de laboratório.</li>
       </ul>
     </div>
-
     <div class="entry">
       <div class="row">
-        <span class="left title">TraceGuard (Plataforma de Observabilidade Self-Hosted)</span>
-        <span class="right">TCC em Equipe (Em Andamento)</span>
+        <span class="left"><span class="title">Chrono GEE: previsão de emissões de N₂O</span>, pesquisa acadêmica em equipe</span>
+        <span class="right dates">2026</span>
       </div>
-      <div class="tech-stack">Node.js | TypeScript | Fastify | Next.js | PostgreSQL | RabbitMQ | Redis</div>
+      <div class="tech-stack">NestJS, TypeScript, Prisma, PostgreSQL, JWT, Swagger, Docker, Python</div>
       <ul class="bullets">
-        <li>Desenvolvimento de uma plataforma self-hosted de observabilidade unificada, reunindo telemetria APM com contexto de trace, dashboard em tempo real, motor de alertas e proteção RASP contra bots e scraping.</li>
-        <li>Implementação de pipeline de ingestão assíncrona com RabbitMQ e PostgreSQL, propagando contexto de trace via SDK próprio (AsyncLocalStorage) e transmitindo eventos em tempo real por WebSocket.</li>
-        <li>Arquitetura em monorepo pnpm (Fastify, Next.js, Redis), com motor de alertas configurável e mitigação de fadiga de notificações via cooldown/supressão.</li>
+        <li>Criei os endpoints REST do gráfico histórico e do mapa de calor por estado, com dados de 1970 a 2024.</li>
+        <li>Usei uma materialized view para evitar consultas diretas a tabelas de cerca de 18 milhões de linhas.</li>
       </ul>
+    </div>
+    <div class="entry">
+      <div class="row">
+        <span class="left"><span class="title">Sistema Anti-Calote</span>, projeto em equipe, <a href="https://github.com/gabriolli/projeto-anti-calote" target="_blank" rel="noopener">código no GitHub</a></span>
+        <span class="right dates">2026</span>
+      </div>
+      <div class="tech-stack">Node.js, Express, TypeScript, Next.js, PostgreSQL, Knex, Docker, Clean Architecture</div>
+      <ul class="bullets">
+        <li>Cobranças automáticas por PIX e cartão, com webhooks do Asaas e lembretes agendados pelo WhatsApp.</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="row">
+        <span class="left"><span class="title">AnotaAí!</span>, projeto individual, <a href="https://github.com/gabriolli/anota-ai" target="_blank" rel="noopener">código no GitHub</a></span>
+        <span class="right dates">2026</span>
+      </div>
+      <div class="tech-stack">React Native, Expo, TypeScript, SQLite</div>
+      <ul class="bullets">
+        <li>Aplicativo de notas com fotos, busca, filtros e lembretes, criado em cerca de uma semana para uso no trabalho.</li>
+      </ul>
+    </div>
+    <div class="entry">
+      <div class="row"><span><span class="title">Outros:</span> <a href="https://github.com/gabriolli/API-E-commerce" target="_blank" rel="noopener">API de e-commerce</a> com login (Python, Flask) e <a href="https://github.com/gabriolli/CC-paradigmas-api-todos" target="_blank" rel="noopener">API de tarefas</a> em Rust, Clojure e TypeScript (equipe)</span></div>
     </div>
   </section>
 
   <section>
-    <h2>Habilidades</h2>
-    <div class="skills-table">
-      <div class="skills-row">
-        <div class="skills-label">Competências:</div>
-        <div class="skills-value">Desenvolvimento de APIs - Clean Architecture - Desenvolvimento Mobile - Observabilidade e Monitoramento - Mensageria Assíncrona - Estrutura de Dados - Integração de Sistemas - Infraestrutura de Rede.</div>
-      </div>
-      <div class="skills-row">
-        <div class="skills-label">Ferramentas:</div>
-        <div class="skills-value">Node.js - TypeScript - Fastify - Next.js - React Native - PostgreSQL - SQLite - RabbitMQ - Redis - Python - FastAPI - Docker.</div>
+    <h2>Formação</h2>
+    <div class="entry">
+      <div class="row">
+        <span class="left"><span class="title">Bacharelado em Ciência da Computação</span>, Universidade de Franca (Unifran)</span>
+        <span class="right dates">Abr 2023 – Dez 2026</span>
       </div>
     </div>
   </section>

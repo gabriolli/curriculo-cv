@@ -1,0 +1,121 @@
+% Currículo de Gabriel Marques Piza
+% Compilar com: pdflatex curriculo-gabriel-marques-piza.tex
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[brazil]{babel}
+\usepackage[scaled=0.96]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage[top=1.5cm,bottom=1.4cm,left=1.6cm,right=1.6cm]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+
+% Texto selecionável e legível por sistemas de triagem (ATS)
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\hypersetup{
+  pdftitle={Gabriel Marques Piza - Desenvolvedor Full Stack Júnior},
+  pdfauthor={Gabriel Marques Piza},
+  pdfkeywords={Desenvolvedor Full Stack, Back-end, Python, TypeScript, Node.js, React, Next.js, NestJS, PostgreSQL, Docker}
+}
+
+\definecolor{destaque}{HTML}{14505A}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\raggedright
+\hyphenpenalty=10000
+
+\titleformat{\section}{\color{destaque}\bfseries\normalsize}{}{0pt}{}[\vspace{-6pt}{\color{destaque}\rule{\linewidth}{0.6pt}}]
+\titlespacing*{\section}{0pt}{6pt}{1pt}
+
+\setlist[itemize]{leftmargin=1.1em,itemsep=0.5pt,topsep=1pt,parsep=0pt,partopsep=0pt,label=\textbullet}
+
+% \entrada{título}{complemento}{data}
+\newcommand{\entrada}[3]{\textbf{#1}#2\hfill #3\par}
+\newcommand{\stack}[1]{{\footnotesize\color{destaque}#1}\par}
+\newcommand{\espaco}{\vspace{3pt}}
+\newcommand{\grupo}[2]{\textbf{#1:} #2\par\vspace{1pt}}
+
+\begin{document}
+\small
+
+\begin{center}
+  {\LARGE\bfseries Gabriel Marques Piza}\\[3pt]
+  {\normalsize\color{destaque}\bfseries Desenvolvedor Full Stack Júnior}\\[3pt]
+  Franca, SP (presencial, híbrido ou remoto) \,|\, (35) 99107-3227 \,|\, \href{mailto:gmpiza777@gmail.com}{gmpiza777@gmail.com}\\
+  \href{https://www.linkedin.com/in/gabriolli}{linkedin.com/in/gabriolli} \,|\, \href{https://github.com/gabriolli}{github.com/gabriolli}
+\end{center}
+
+\section{Resumo}
+Desenvolvedor full stack com experiência em TypeScript, Node.js, React, Next.js, Python e PostgreSQL. Criei e publiquei um sistema de agendamento para um cliente real, com Docker e CI, e desenvolvi em equipe uma plataforma de observabilidade open source. Na Drone West, uno programação e contato com a operação para automatizar processos.
+
+\section{Competências técnicas}
+\grupo{Linguagens}{TypeScript, JavaScript, Python, SQL, C, HTML5, CSS3}
+\grupo{Back-end}{Node.js, NestJS, Express, Fastify, Flask, APIs REST, WebSocket, JWT, Prisma, Zod, Swagger}
+\grupo{Front-end e mobile}{React, Next.js, Tailwind CSS, React Native, Expo}
+\grupo{Dados e mensageria}{PostgreSQL, SQLite, Redis, RabbitMQ}
+\grupo{DevOps e qualidade}{Docker, GitHub Actions (CI/CD), Git, Coolify, Vitest, k6, observabilidade (APM)}
+\grupo{Práticas}{Clean Architecture, testes automatizados, revisão de código, documentação técnica, LLMs e MCP}
+
+\section{Experiência profissional}
+\entrada{Técnico de Drones}{, Drone West}{Jul 2025 -- Atual}
+\begin{itemize}
+  \item Desenvolvo soluções internas em Python, JavaScript e C, para web e microcontroladores.
+  \item Automatizei processos de manutenção e calibração de drones, reduzindo o tempo de execução.
+  \item Treinei alunos em cursos de manutenção e eletrônica.
+\end{itemize}
+\espaco
+\entrada{Atendente e Aprendiz em Programação}{, Drone West}{Set 2024 -- Jun 2025}
+\espaco
+\entrada{Atendimento ao Cliente e Vendas}{, Rural Drones}{Mai 2024 -- Set 2024}
+
+\section{Projetos}
+\entrada{Sistema de Agendamento para Barbearia}{, projeto individual para cliente}{2026}
+\stack{Next.js, React, TypeScript, PostgreSQL, Tailwind CSS, Docker, GitHub Actions, Vitest}
+\begin{itemize}
+  \item Desenvolvi o agendamento on-line e o painel administrativo, com agenda, clientes, pagamentos e exportação em CSV.
+  \item Impedi reservas duplicadas com uma restrição no PostgreSQL, que resolve pedidos simultâneos no próprio banco.
+  \item Publiquei em VPS com Docker e Coolify, com CI, testes automatizados e recursos de privacidade para a LGPD.
+\end{itemize}
+\espaco
+\entrada{TraceGuard: observabilidade e APM}{, TCC em dupla, \href{https://github.com/ThiagoBelagamba/Trace-Guard}{github.com/ThiagoBelagamba/Trace-Guard}}{2026}
+\stack{TypeScript, Node.js, Fastify, Express, Next.js, PostgreSQL, RabbitMQ, Redis, WebSocket, MCP, Docker}
+\begin{itemize}
+  \item Redesenhei o painel em tempo real e implementei o vínculo entre cada alerta e os traces que o causaram.
+  \item Criei a validação de entrada e saída do LLM e a avaliação do diagnóstico de incidentes, com 112 traces de teste.
+  \item A plataforma reduziu 150 notificações potenciais a 3 alertas em teste de laboratório.
+\end{itemize}
+\espaco
+\entrada{Chrono GEE: previsão de emissões de N\textsubscript{2}O}{, pesquisa acadêmica em equipe}{2026}
+\stack{NestJS, TypeScript, Prisma, PostgreSQL, JWT, Swagger, Docker, Python}
+\begin{itemize}
+  \item Criei os endpoints REST do gráfico histórico e do mapa de calor por estado, com dados de 1970 a 2024.
+  \item Usei uma materialized view para evitar consultas diretas a tabelas de cerca de 18 milhões de linhas.
+\end{itemize}
+\espaco
+\entrada{Sistema Anti-Calote}{, projeto em equipe, \href{https://github.com/gabriolli/projeto-anti-calote}{github.com/gabriolli/projeto-anti-calote}}{2026}
+\stack{Node.js, Express, TypeScript, Next.js, PostgreSQL, Knex, Docker, Clean Architecture}
+\begin{itemize}
+  \item Cobranças automáticas por PIX e cartão, com webhooks do Asaas e lembretes agendados pelo WhatsApp.
+\end{itemize}
+\espaco
+\entrada{AnotaAí!}{, projeto individual, \href{https://github.com/gabriolli/anota-ai}{github.com/gabriolli/anota-ai}}{2026}
+\stack{React Native, Expo, TypeScript, SQLite}
+\begin{itemize}
+  \item Aplicativo de notas com fotos, busca, filtros e lembretes, criado em cerca de uma semana para uso no trabalho.
+\end{itemize}
+\espaco
+\textbf{Outros:} \href{https://github.com/gabriolli/API-E-commerce}{API de e-commerce} com login (Python, Flask) e \href{https://github.com/gabriolli/CC-paradigmas-api-todos}{API de tarefas} em Rust, Clojure e TypeScript (equipe)\par
+
+\section{Formação e idiomas}
+\entrada{Bacharelado em Ciência da Computação}{, Universidade de Franca (Unifran)}{Abr 2023 -- Dez 2026}
+\vspace{2pt}
+\textbf{Idiomas:} português nativo e inglês intermediário (B1)
+
+\end{document}
